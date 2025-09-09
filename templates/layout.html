@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NasriSuq</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <h2 id="logo">Nasri<span>Suq</span></h2>
+        <div style="display: flex;">
+            <form method="GET" action="/">
+                <div id="search-container">
+                    <input type="text" name="q" id="search-input" placeholder="Search products..." value="{{ request.args.get('q', '') }}">
+                    <button id="search-button" type="submit">🔍</button>
+                </div>
+            </form>
+            <a href="{{ url_for('view_cart') }}" id="cart_link">
+                <div id="cart_link_layout">
+                    <img src="{{ url_for('static', filename='images/shopping-cart-2.png') }}" alt="Cart" id="cart_img">
+                    <div id="cart_link_col2">
+                        <span id="cart_num">{{ session_cart | length or 0 }}</span>
+                        <span id="cart_span">Cart</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <p style="font-size: 8px;">Mini Shop by dev Nasri &copy; 2025</p>
+    </footer>
+</body>
+</html>

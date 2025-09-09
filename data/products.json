@@ -1,0 +1,51 @@
+[
+    {
+        "id": "p-001",
+        "name": "Apple Watch ultra",
+        "price": 80000,
+        "stock": 10,
+        "image": "static/images/apple-watch-ultra-2-gps-cellular-49mm-titanium-case-with-orange-ocean-band-digital-o494226901-p60456.webp.jpeg"
+    },
+    {
+        "id": "p-002",
+        "name": "CCTV Camera",
+        "price": 78000,
+        "stock": 12,
+        "image": "static/images/cctv_camera.png"
+    },
+    {
+        "id": "p-003",
+        "name": "Connext VR box",
+        "price": 90000,
+        "stock": 10,
+        "image": "static/images/vr.png"
+    },
+    {
+        "id": "p-004",
+        "name": "Playstation 5",
+        "price": 120000,
+        "stock": 11,
+        "image": "static/images/Screenshot_2025-09-09_at_3.51.42_in_the_afternoon.png"
+    },
+    {
+        "id": "p-005",
+        "name": "Ps 5 Joystick",
+        "price": 6000,
+        "stock": 4,
+        "image": "static/images/Screenshot_2025-09-09_at_3.54.19_in_the_afternoon.png"
+    },
+    {
+        "id": "p-006",
+        "name": "Headphone",
+        "price": 2500,
+        "stock": 39,
+        "image": "static/images/Screenshot_2025-09-09_at_3.58.31_in_the_afternoon.png"
+    },
+    {
+        "id": "p-007",
+        "name": "Earbuds",
+        "price": 3000,
+        "stock": 20,
+        "image": "static/images/Screenshot_2025-09-09_at_4.01.45_in_the_afternoon.png"
+    }
+]

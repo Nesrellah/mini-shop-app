@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="checkout_box">
+    <h2>Checkout</h2>
+    <form action="{{ url_for('process_checkout') }}" method="POST">
+        <input type="text" class="checkout_input" name="name" placeholder=" Your Name" required>
+
+        <input type="email" class="checkout_input" name="email" placeholder="Your Email" required>
+
+        <input name="address" class="checkout_input" type="text" placeholder="Delivery Address" required>
+
+        <button class="checkout_btn" type="submit">Place Order</button>
+    </form>
+</div>
+{% endblock %}
